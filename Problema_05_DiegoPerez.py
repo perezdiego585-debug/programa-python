@@ -1,4 +1,4 @@
-# Nombre del estudiante: Diego Armando Pérez Avellaneda
+# Nombre: Diego Armando Pérez Avellaneda
 # Grupo: 213022_453
 # Programa: Ingeniería Industrial
 # Fase 5 - Evaluación Final POA
